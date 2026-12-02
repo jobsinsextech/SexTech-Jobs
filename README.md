@@ -1,7 +1,7 @@
 <!-- prettier-ignore-start -->
 # SexTech Jobs — 2026
 
-<sub><small>Last updated: Dec 1, 2026 at 01:53 UTC</small></sub>
+<sub><small>Last updated: Dec 2, 2026 at 10:46 UTC</small></sub>
 
 Daily SexTech engineering, product, and design jobs curated by Jobs in SexTech.
 Updated daily by [Jobs in SexTech](https://jobsinsextech.com?utm_source=github&utm_medium=repo&utm_campaign=github-sextech-jobs).
@@ -12,6 +12,11 @@ Visit [Jobs in SexTech](https://jobsinsextech.com?utm_source=github&utm_medium=r
 
 | Company | Position | Location | Workplace | Type | Date |
 | ------- | -------- | -------- | --------- | ---- | ---- |
+| **[Flo Health](https://jobsinsextech.com/jobs/flo-health-creative-strategist-e1301d87?utm_source=github&utm_medium=repo&utm_campaign=github-sextech-jobs)** | **[Creative Strategist](https://jobsinsextech.com/jobs/flo-health-creative-strategist-e1301d87?utm_source=github&utm_medium=repo&utm_campaign=github-sextech-jobs)** | Vilnius\| Poland \| Ukraine | On Site | Full Time | Dec 1 |
+| **[Flo Health](https://jobsinsextech.com/jobs/flo-health-performance-marketing-copywriter-4d111860?utm_source=github&utm_medium=repo&utm_campaign=github-sextech-jobs)** | **[Performance Marketing Copywriter](https://jobsinsextech.com/jobs/flo-health-performance-marketing-copywriter-4d111860?utm_source=github&utm_medium=repo&utm_campaign=github-sextech-jobs)** | United Kingdom | On Site | Full Time | Nov 30 |
+| **[Flo Health](https://jobsinsextech.com/jobs/flo-health-graphic-designer-a429f1f4?utm_source=github&utm_medium=repo&utm_campaign=github-sextech-jobs)** | **[Graphic Designer](https://jobsinsextech.com/jobs/flo-health-graphic-designer-a429f1f4?utm_source=github&utm_medium=repo&utm_campaign=github-sextech-jobs)** | Vilnius \| Poland \| Ukraine | On Site | Full Time | Nov 30 |
+| **[Allara Health](https://jobsinsextech.com/jobs/allara-health-patient-billing-specialist-international-2ae771c5?utm_source=github&utm_medium=repo&utm_campaign=github-sextech-jobs)** | **[Patient Billing Specialist (International)](https://jobsinsextech.com/jobs/allara-health-patient-billing-specialist-international-2ae771c5?utm_source=github&utm_medium=repo&utm_campaign=github-sextech-jobs)** | Philippines | On Site | intern | Nov 30 |
+| **[Flo Health](https://jobsinsextech.com/jobs/flo-health-senior-ux-researcher-06110969?utm_source=github&utm_medium=repo&utm_campaign=github-sextech-jobs)** | **[Senior UX Researcher](https://jobsinsextech.com/jobs/flo-health-senior-ux-researcher-06110969?utm_source=github&utm_medium=repo&utm_campaign=github-sextech-jobs)** | London | On Site | Full Time | Nov 30 |
 | **[Lovehoney Group](https://jobsinsextech.com/jobs/lovehoney-group-b2b-quality-assurance-supervisor-34319091?utm_source=github&utm_medium=repo&utm_campaign=github-sextech-jobs)** | **[B2B Quality Assurance Supervisor](https://jobsinsextech.com/jobs/lovehoney-group-b2b-quality-assurance-supervisor-34319091?utm_source=github&utm_medium=repo&utm_campaign=github-sextech-jobs)** | Atlanta, GA | On Site | Full Time | Nov 28 |
 | **[Flo Health](https://jobsinsextech.com/jobs/flo-health-video-editor-747a39fb?utm_source=github&utm_medium=repo&utm_campaign=github-sextech-jobs)** | **[Video Editor](https://jobsinsextech.com/jobs/flo-health-video-editor-747a39fb?utm_source=github&utm_medium=repo&utm_campaign=github-sextech-jobs)** | Lithuania \| Ukraine \| Poland | On Site | Full Time | Nov 26 |
 | **[Aylo](https://jobsinsextech.com/jobs/aylo-sr-network-specialist-6852dc49?utm_source=github&utm_medium=repo&utm_campaign=github-sextech-jobs)** | **[Sr. Network Specialist](https://jobsinsextech.com/jobs/aylo-sr-network-specialist-6852dc49?utm_source=github&utm_medium=repo&utm_campaign=github-sextech-jobs)** | Montréal, Quebec | On Site | Full Time | Nov 26 |
@@ -57,20 +62,15 @@ Visit [Jobs in SexTech](https://jobsinsextech.com?utm_source=github&utm_medium=r
 | **[Flo Health](https://jobsinsextech.com/jobs/flo-health-principal-infrastructure-engineer-828aa496?utm_source=github&utm_medium=repo&utm_campaign=github-sextech-jobs)** | **[Principal Infrastructure Engineer](https://jobsinsextech.com/jobs/flo-health-principal-infrastructure-engineer-828aa496?utm_source=github&utm_medium=repo&utm_campaign=github-sextech-jobs)** | London | On Site | Full Time | Nov 16 |
 | **[Lovehoney Group](https://jobsinsextech.com/jobs/lovehoney-group-junior-brand-manager-e59f1e75?utm_source=github&utm_medium=repo&utm_campaign=github-sextech-jobs)** | **[Junior Brand Manager](https://jobsinsextech.com/jobs/lovehoney-group-junior-brand-manager-e59f1e75?utm_source=github&utm_medium=repo&utm_campaign=github-sextech-jobs)** | Berlin | On Site | Full Time | Nov 16 |
 | **[Match Group](https://jobsinsextech.com/jobs/match-group-global-operations-specialist-afabad4c?utm_source=github&utm_medium=repo&utm_campaign=github-sextech-jobs)** | **[Global Operations Specialist](https://jobsinsextech.com/jobs/match-group-global-operations-specialist-afabad4c?utm_source=github&utm_medium=repo&utm_campaign=github-sextech-jobs)** | Dallas, Texas | On Site | Full Time | Nov 14 |
-| **[Match Group](https://jobsinsextech.com/jobs/match-group-remediation-specialist-0a9a8698?utm_source=github&utm_medium=repo&utm_campaign=github-sextech-jobs)** | **[Remediation Specialist](https://jobsinsextech.com/jobs/match-group-remediation-specialist-0a9a8698?utm_source=github&utm_medium=repo&utm_campaign=github-sextech-jobs)** | New York, New York | On Site | Full Time | Nov 13 |
-| **[Flo Health](https://jobsinsextech.com/jobs/flo-health-customer-support-specialist-2-2-schedule-freelance-contract-039ee215?utm_source=github&utm_medium=repo&utm_campaign=github-sextech-jobs)** | **[Customer Support Specialist - 2/2 schedule - Freelance Contract](https://jobsinsextech.com/jobs/flo-health-customer-support-specialist-2-2-schedule-freelance-contract-039ee215?utm_source=github&utm_medium=repo&utm_campaign=github-sextech-jobs)** | Remote | Remote | Contract | Nov 13 |
-| **[Match Group](https://jobsinsextech.com/jobs/match-group-senior-privacy-counsel-tinder-c6e4aba8?utm_source=github&utm_medium=repo&utm_campaign=github-sextech-jobs)** | **[Senior Privacy Counsel, Tinder](https://jobsinsextech.com/jobs/match-group-senior-privacy-counsel-tinder-c6e4aba8?utm_source=github&utm_medium=repo&utm_campaign=github-sextech-jobs)** | West Hollywood, California | On Site | Full Time | Nov 13 |
-| **[Tia](https://jobsinsextech.com/jobs/tia-phlebotomist-culver-city-838800eb?utm_source=github&utm_medium=repo&utm_campaign=github-sextech-jobs)** | **[Phlebotomist - Culver City](https://jobsinsextech.com/jobs/tia-phlebotomist-culver-city-838800eb?utm_source=github&utm_medium=repo&utm_campaign=github-sextech-jobs)** | Culver City, California, United States | On Site | Full Time | Nov 11 |
-| **[Allara Health](https://jobsinsextech.com/jobs/allara-health-telehealth-fnp-ft-w2-ddbcb951?utm_source=github&utm_medium=repo&utm_campaign=github-sextech-jobs)** | **[Telehealth FNP: FT W2](https://jobsinsextech.com/jobs/allara-health-telehealth-fnp-ft-w2-ddbcb951?utm_source=github&utm_medium=repo&utm_campaign=github-sextech-jobs)** | Arizona | On Site | Full Time | Nov 10 |
 
 ---
 
-**Current Stats:** 50 jobs | 34% remote | 11 companies | 11 salary ranges listed
+**Current Stats:** 50 jobs | 32% remote | 11 companies | 11 salary ranges listed
 _Note: Stats are based on the current generated GitHub snapshot._
 
 ## Archive
 
-- [2026-12-01 archive](archive/2026-12-01.md)
+- [2026-12-02 archive](archive/2026-12-02.md)
 
 ## About This Repository
 
